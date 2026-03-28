@@ -1,0 +1,14 @@
+/home/csharp/AH/actividad1.5/bin/Debug/net9.0/actividad1.5
+/home/csharp/AH/actividad1.5/bin/Debug/net9.0/actividad1.5.deps.json
+/home/csharp/AH/actividad1.5/bin/Debug/net9.0/actividad1.5.runtimeconfig.json
+/home/csharp/AH/actividad1.5/bin/Debug/net9.0/actividad1.5.dll
+/home/csharp/AH/actividad1.5/bin/Debug/net9.0/actividad1.5.pdb
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.GeneratedMSBuildEditorConfig.editorconfig
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.AssemblyInfoInputs.cache
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.AssemblyInfo.cs
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.csproj.CoreCompileInputs.cache
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.dll
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/refint/actividad1.5.dll
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.pdb
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/actividad1.5.genruntimeconfig.cache
+/home/csharp/AH/actividad1.5/obj/Debug/net9.0/ref/actividad1.5.dll
